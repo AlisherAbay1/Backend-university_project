@@ -1,0 +1,10 @@
+body {
+    background-color: #1f2a1f;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}

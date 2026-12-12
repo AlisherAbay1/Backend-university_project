@@ -9,10 +9,10 @@ app.use(express.json())
 app.post("/calculate-bmi", (req, res) => {
     const weight = Number(req.body.weight)
     const height = Number(req.body.height)
-    if (weight < 0) {
+    if (!Number.isFinite(weight) || weight < 0) {
         return res.status(400).json({"error": 'Weight should be possitive number'});
     } 
-    if (height < 0) {
+    if (!Number.isFinite(height) || height < 0) {
         return res.status(400).json({"error": 'Height should be possitive number'});
     }
     const bmi = weight / ((height / 100) ** 2)

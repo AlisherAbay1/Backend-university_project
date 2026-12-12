@@ -8,3 +8,12 @@ form {
   align-items: center;
   gap: 12px;
 }
+
+#answer_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 200px;
+}

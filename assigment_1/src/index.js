@@ -27,4 +27,8 @@ app.post("/calculate-bmi", (req, res) => {
     }
 })
 
+app.use((req, res) => {
+    res.status(404).sendFile("page_not_found.html", {root: static_pages_url})
+})
+
 app.listen(3000)

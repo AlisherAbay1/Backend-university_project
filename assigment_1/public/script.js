@@ -38,7 +38,7 @@ bmi_calculator_form.addEventListener("submit", async function send_form(event) {
     const height = this.elements.height.value
 
     try {
-        const response = await fetch('/calculate-bmi', {
+        const response = await fetch('/api/v1/calculate-bmi', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ weight, height }),

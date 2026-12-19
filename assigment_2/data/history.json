@@ -12,5 +12,19 @@
     "height": 180,
     "category": "Normal weight",
     "bmi": 24.69
+  },
+  {
+    "date": "2026-12-19T23:14:13.188Z",
+    "weight": 80,
+    "height": 190,
+    "category": "Normal weight",
+    "bmi": 22.16
+  },
+  {
+    "date": "2026-12-19T23:14:24.151Z",
+    "weight": 111,
+    "height": 111,
+    "category": "Obese",
+    "bmi": 90.09
   }
 ]

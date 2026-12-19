@@ -1,0 +1,13 @@
+{
+  "name": "assigment_2",
+  "version": "1.0.0",
+  "description": "BMI calculator",
+  "license": "ISC",
+  "author": "Abay Alisher",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  }
+}

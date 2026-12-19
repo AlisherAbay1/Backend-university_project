@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-12-19T23:05:18.486Z",
+    "weight": 123,
+    "height": 122,
+    "category": "Obese",
+    "bmi": 82.64
+  },
+  {
+    "date": "2026-12-19T23:05:41.531Z",
+    "weight": 80,
+    "height": 180,
+    "category": "Normal weight",
+    "bmi": 24.69
+  }
+]

@@ -4,7 +4,7 @@ import BmiHistoryGateway from "../../infrastructure/geteway/bmi_history.js"
 import path from 'path'
 
 const router = Router()
-const bmi_history_path = path.join(import.meta.dirname, "..", "..", "data", "history.json")
+const bmi_history_path = path.join(import.meta.dirname, "..", "..", "..", "data", "history.json")
 const bmi_history_geteway = new BmiHistoryGateway(bmi_history_path)
 
 router.post("/calculate-bmi", async (req, res) => {

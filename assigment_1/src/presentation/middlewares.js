@@ -1,3 +1,5 @@
+import { static_pages_path } from "../index.js"
+
 export function error_handler(err, req, res, next) {
     console.error(err)
 

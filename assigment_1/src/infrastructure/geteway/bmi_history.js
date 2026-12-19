@@ -6,7 +6,7 @@ export default class BmiHistoryGateway {
     }
 
     async add(record) {
-        const records = this.get_all()
+        const records = await this.get_all()
         records.push(record)
         await writeFile(this.path, JSON.stringify(records, null, 2))
     }

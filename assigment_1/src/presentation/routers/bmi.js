@@ -1,6 +1,6 @@
 import { Router } from "express"
-import { calculate_bmi, get_bmi_category } from "../domain/bmi.js"
-import BmiHistoryGateway from "../infrastructure/geteway/bmi_history.js"
+import { calculate_bmi, get_bmi_category } from "../../domain/bmi.js"
+import BmiHistoryGateway from "../../infrastructure/geteway/bmi_history.js"
 import path from 'path'
 
 const router = Router()
